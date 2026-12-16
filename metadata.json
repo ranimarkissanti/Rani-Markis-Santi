@@ -1,0 +1,8 @@
+{
+  "name": "Petualangan Makanan Sehat – Little Healthy Chef",
+  "description": "Aplikasi game edukatif interaktif untuk anak TK usia 4–6 tahun mengenal, memilih, mengelompokkan, dan membuat makanan sehat bersama Chef Cici.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
